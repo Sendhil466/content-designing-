@@ -1,4 +1,4 @@
-# SIKEAir: Marvel Edition Footwares
+# SIKEAir: Marvel Edition Footwares | Content Designing
 
 Welcome to the official repository for the **SIKEAir Footwear Design & Strategy Presentation**. This repository contains the comprehensive pitch deck, design variations, and market strategy for the upcoming SIKEAir product lineup, focusing on the high-performance **LOKI VARIANT** and the revolutionary **x-sole** cushioning technology.
 
