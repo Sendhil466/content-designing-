@@ -6,7 +6,7 @@ Welcome to the official repository for the **SIKEAir Footwear Design & Strategy 
 
 ## 👟 Executive Summary
 
-SIKEAir represents a paradigm shift in performance footwear, blending cutting-edge ergonomics with street-ready aesthetics. Designed for elite athletes and style-conscious individuals alike, the SIKEAir collection redefines comfort, responsiveness, and durability.
+SIKEAir represents a paradigm shift in performance sneakers, blending cutting-edge ergonomics with street-ready aesthetics. Designed for elite athletes and style-conscious individuals alike, the SIKEAir collection redefines comfort, responsiveness, and durability.
 
 ### Key Highlights
 *   **The LOKI VARIANT:** Our flagship model featuring an adaptive chassis designed for multi-directional stability and high-impact energy return.
